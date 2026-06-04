@@ -13,7 +13,6 @@ export default function AegisMuliaProfile() {
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
 
-  // --- DATA ---
   const services = [
     { icon: "☁️", title: "Digital Transformation & Cloud", desc: "Cloud Computing (AWS, Azure, GCP), Cloud Migration & Optimization, Hybrid & Multi-cloud Strategy, SaaS/PaaS/IaaS solutions." },
     { icon: "🤖", title: "AI & Machine Learning", desc: "AI Voice Generative, Generative AI & NLP, AI-driven Chatbots, Predictive Analytics, Computer Vision & Deep Learning." },
@@ -33,7 +32,6 @@ export default function AegisMuliaProfile() {
     { year: "2025", title: "Independent Apps", desc: "Embarked on developing independent apps, creating innovative solutions that empower businesses and enhance user experiences." }
   ];
 
-  // FULL PORTFOLIO from PDF
   const portfolios = [
     {
       client: "PT Pertamina (Persero)",
