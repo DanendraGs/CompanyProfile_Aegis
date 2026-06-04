@@ -247,7 +247,7 @@ export default function AegisMuliaProfile() {
       <header className={`fixed w-full top-0 z-50 transition-all duration-300 ${isScrolled ? 'bg-white/95 backdrop-blur-md shadow-md py-3' : 'bg-transparent py-5'}`}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center">
           <div className="flex items-center gap-3">
-            <span className={`font-bold text-xl tracking-tight ${isScrolled ? 'text-blue-900' : 'text-white'}`}>Aegis Mulia</span>
+            <span className={`font-bold text-xl tracking-tight ${isScrolled ? 'text-blue-900' : 'text-white'}`}>PT. Aegis Mulia Teknologi</span>
           </div>
           <nav className="hidden md:flex gap-8">
             {['Home', 'About', 'Services', 'Portfolio', 'Team', 'Contact'].map(item => (
